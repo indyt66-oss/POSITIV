@@ -27,15 +27,15 @@ def main():
     old=json.loads(OUT.read_text()) if OUT.exists() else []
     videos={v['id']:v for v in old if 0<v.get('duration',0)<=600}
     themes={'Science':'science découverte positive','Nature':'protection nature animaux sauvetage','Solidarité':'solidarité initiative positive','Innovation':'innovation écologique solution'}
-    theme=list(themes)[datetime.now(timezone.utc).hour%len(themes)]
-    hits=api('search',part='snippet',q=themes[theme],type='video',maxResults=25)
+    theme=list(themes)[datetime.now(timezone.utc).timetuple().tm_yday%len(themes)]
+    hits=api('search',part='snippet',q=themes[theme],type='video',maxResults=50,videoEmbeddable='true',safeSearch='strict',relevanceLanguage='fr')
     ids=[x['id']['videoId'] for x in hits]
     if ids:
         for x in api('videos',part='snippet,contentDetails,status',id=','.join(ids)):
             d=seconds(x['contentDetails']['duration'])
             if not 0<d<=600 or not x['status'].get('embeddable') or x['status'].get('privacyStatus')!='public': continue
             i=x['id']; s=x['snippet']
-            videos[i]={'id':i,'title':s['title'],'theme':theme,'source':'YouTube','channel':s['channelTitle'],'published':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+i,'duration':d,'status':videos.get(i,{}).get('status','pending_review')}
+            videos[i]={**videos.get(i,{}),'id':i,'title':s['title'],'theme':theme,'source':'YouTube','channel':s['channelTitle'],'published':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+i,'duration':d,'status':videos.get(i,{}).get('status','pending_review')}
     OUT.write_text(json.dumps(sorted(videos.values(),key=lambda x:x['published'],reverse=True)[:500],ensure_ascii=False,indent=2)+'\n')
     print('Candidates:',len(videos))
 if __name__=='__main__':main()
