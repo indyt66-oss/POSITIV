@@ -8,7 +8,10 @@
     "published": "2026-12-02T18:01:29Z",
     "url": "https://www.youtube.com/watch?v=S3fg71Shl9s",
     "duration": 28,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "OoxKNLcmZ8Y",
@@ -19,7 +22,10 @@
     "published": "2026-11-28T17:00:25Z",
     "url": "https://www.youtube.com/watch?v=OoxKNLcmZ8Y",
     "duration": 50,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "tOBmPgFbmXY",
@@ -52,7 +58,10 @@
     "published": "2026-11-08T15:47:18Z",
     "url": "https://www.youtube.com/watch?v=s77iKVK688k",
     "duration": 17,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "QO9pyXyMv4E",
@@ -162,7 +171,10 @@
     "published": "2026-03-25T17:11:00Z",
     "url": "https://www.youtube.com/watch?v=sI6raRlgN_k",
     "duration": 89,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "fJ6csx76bNg",
@@ -184,7 +196,10 @@
     "published": "2025-10-01T12:00:20Z",
     "url": "https://www.youtube.com/watch?v=yJWkzUDVb9Q",
     "duration": 25,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "1KCphR_BglA",
@@ -206,7 +221,10 @@
     "published": "2025-08-28T13:18:02Z",
     "url": "https://www.youtube.com/watch?v=gs6YGJ4zYac",
     "duration": 89,
-    "status": "pending_review"
+    "status": "approved",
+    "review_basis": "title_and_source_metadata",
+    "language": "fr",
+    "region": "France"
   },
   {
     "id": "pKD95QnrJ68",
