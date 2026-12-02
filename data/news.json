@@ -1,1 +1,455 @@
-{"articles":[],"updated":null}
+{
+  "updated": "2026-12-02T21:14:30.404105+00:00",
+  "articles": [
+    {
+      "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+      "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-26T14:00:54+00:00"
+    },
+    {
+      "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+      "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+      "url": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-26T11:00:41+00:00"
+    },
+    {
+      "title": "Good News in History, November 26",
+      "url": "https://www.goodnewsnetwork.org/events061125-2/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+      "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-25T19:30:55+00:00"
+    },
+    {
+      "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
+      "url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-25T16:30:05+00:00"
+    },
+    {
+      "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+      "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-25T14:00:36+00:00"
+    },
+    {
+      "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+      "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-25T12:59:08+00:00"
+    },
+    {
+      "title": "Good News in History, November 25",
+      "url": "https://www.goodnewsnetwork.org/events061125/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
+      "url": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-24T20:29:57+00:00"
+    },
+    {
+      "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
+      "url": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-24T16:30:36+00:00"
+    },
+    {
+      "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
+      "url": "https://www.goodnewsnetwork.org/thanksgiving-heroes-rob-adams-childhood-promise/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-24T12:52:48+00:00"
+    },
+    {
+      "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
+      "url": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-24T12:30:30+00:00"
+    },
+    {
+      "title": "Good News in History, November 24",
+      "url": "https://www.goodnewsnetwork.org/events061124/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+      "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T22:00:41+00:00"
+    },
+    {
+      "title": "Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’",
+      "url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T18:00:29+00:00"
+    },
+    {
+      "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
+      "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T16:04:07+00:00"
+    },
+    {
+      "title": "Freddie Nole Waits at the Prison Gates So No One Walks Out Alone",
+      "url": "https://www.goodnewsnetwork.org/freddie-nole-waits-at-the-prison-gates-so-no-one-walks-out-alone/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T13:35:29+00:00"
+    },
+    {
+      "title": "How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives",
+      "url": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T12:40:07+00:00"
+    },
+    {
+      "title": "First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon",
+      "url": "https://www.goodnewsnetwork.org/first-of-3-consecutive-supermoons-to-begin-tonight-look-to-the-east-for-the-beaver-moon/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T12:30:42+00:00"
+    },
+    {
+      "title": "Good News in History, November 23",
+      "url": "https://www.goodnewsnetwork.org/events061123/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder",
+      "url": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-23T01:55:12+00:00"
+    },
+    {
+      "title": "First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’s Wish For Diversion During Chemo",
+      "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-22T18:41:56+00:00"
+    },
+    {
+      "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
+      "url": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-22T14:58:57+00:00"
+    },
+    {
+      "title": "Good News in History, November 22",
+      "url": "https://www.goodnewsnetwork.org/events061122/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-22T08:00:00+00:00"
+    },
+    {
+      "title": "Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion",
+      "url": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-21T17:30:30+00:00"
+    },
+    {
+      "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
+      "url": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-21T15:53:53+00:00"
+    },
+    {
+      "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
+      "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-21T14:24:30+00:00"
+    },
+    {
+      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-21-2026/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-21T11:00:55+00:00"
+    },
+    {
+      "title": "Good News in History, November 21",
+      "url": "https://www.goodnewsnetwork.org/events061121/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-21T08:00:00+00:00"
+    },
+    {
+      "title": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
+      "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-20T16:00:53+00:00"
+    },
+    {
+      "title": "Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals",
+      "url": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-20T14:00:46+00:00"
+    },
+    {
+      "title": "Every Tuesday, This Chef Cooks for 100 People in Need Using Random Food Bank Ingredients",
+      "url": "https://www.goodnewsnetwork.org/every-tuesday-this-chef-cooks-for-100-people-in-need-using-random-food-bank-ingredients/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-20T12:30:29+00:00"
+    },
+    {
+      "title": "Good News in History, November 20",
+      "url": "https://www.goodnewsnetwork.org/events061120/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-20T08:00:00+00:00"
+    },
+    {
+      "title": "She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000",
+      "url": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-19T16:26:23+00:00"
+    },
+    {
+      "title": "Empire State Building Lit Up with Gold Marks Historic Milestone of NASA’s Voyager 1 This Week",
+      "url": "https://www.goodnewsnetwork.org/empire-state-building-lit-up-with-gold-to-celebrate-nasa-spacecraft-passing-one-light-day-from-earth/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-19T14:00:49+00:00"
+    },
+    {
+      "title": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
+      "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-19T12:30:10+00:00"
+    },
+    {
+      "title": "Good News in History, November 19",
+      "url": "https://www.goodnewsnetwork.org/events061119/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-19T08:00:00+00:00"
+    },
+    {
+      "title": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+      "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-18T19:30:50+00:00"
+    },
+    {
+      "title": "Siblings Build 430-Step ‘Sky Ladder’ for Their Mother Who Refuses to Live in the City",
+      "url": "https://www.goodnewsnetwork.org/siblings-build-430-step-sky-ladder-for-their-mother-who-refuses-to-live-in-the-city/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-18T16:30:42+00:00"
+    },
+    {
+      "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
+      "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-18T14:00:45+00:00"
+    },
+    {
+      "title": "Scientists ‘Cure’ Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy",
+      "url": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-18T12:30:20+00:00"
+    },
+    {
+      "title": "Good News in History, November 18",
+      "url": "https://www.goodnewsnetwork.org/events061118/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-18T08:00:00+00:00"
+    },
+    {
+      "title": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
+      "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T19:30:43+00:00"
+    },
+    {
+      "title": "Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime",
+      "url": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T16:30:41+00:00"
+    },
+    {
+      "title": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
+      "url": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T15:55:24+00:00"
+    },
+    {
+      "title": "Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates",
+      "url": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T14:00:28+00:00"
+    },
+    {
+      "title": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
+      "url": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T12:30:18+00:00"
+    },
+    {
+      "title": "Good News in History, November 17",
+      "url": "https://www.goodnewsnetwork.org/events061117/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-17T08:00:00+00:00"
+    },
+    {
+      "title": "Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain",
+      "url": "https://www.goodnewsnetwork.org/farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient-miracle-grain/",
+      "source": "Good News Network",
+      "language": "en",
+      "region": "Monde",
+      "category": "Initiatives positives",
+      "published": "2026-11-16T19:30:28+00:00"
+    }
+  ]
+}
