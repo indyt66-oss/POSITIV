@@ -3,6 +3,10 @@ name: Collecte vidéos POSITIV
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/youtube.yml'
+      - 'youtube_collector.py'
   schedule:
     - cron: '17 6 * * *'
 
