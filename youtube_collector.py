@@ -1,12 +1,17 @@
-import os,json,re,urllib.parse,urllib.request
+import os,json,re,urllib.parse,urllib.request,urllib.error
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
 KEY=os.environ.get('YOUTUBE_API_KEY','')
 OUT=Path('data/videos.json')
 def api(endpoint,**params):
     params['key']=KEY
-    with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(params),timeout=30) as r:
-        return json.load(r)['items']
+    try:
+        with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(params),timeout=30) as r:
+            return json.load(r)['items']
+    except urllib.error.HTTPError as e:
+        try: reason=json.load(e).get('error',{}).get('errors',[{}])[0].get('reason','unknown')
+        except Exception: reason='unknown'
+        raise SystemExit(f'YouTube HTTP {e.code}: {reason}') from None
 def seconds(s):
     m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',s)
     return sum(int(x or 0)*n for x,n in zip(m.groups(),(3600,60,1))) if m else 0
