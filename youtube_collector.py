@@ -9,9 +9,16 @@ def api(endpoint,**params):
         with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(params),timeout=30) as r:
             return json.load(r)['items']
     except urllib.error.HTTPError as e:
-        try: reason=json.load(e).get('error',{}).get('errors',[{}])[0].get('reason','unknown')
-        except Exception: reason='unknown'
-        raise SystemExit(f'YouTube {endpoint} HTTP {e.code}: {reason}') from None
+        try:
+            error=json.load(e).get('error',{})
+            reason=error.get('errors',[{}])[0].get('reason','unknown')
+            message=str(error.get('message',''))
+            # Never log a credential, even if echoed by the API.
+            message=message.replace(KEY.strip(),'[REDACTED]') if KEY.strip() else message
+            message=re.sub(r'AIza[\w-]+','[REDACTED]',message)
+            details=[str(d.get('reason','')) for d in error.get('details',[]) if isinstance(d,dict)]
+        except Exception: reason,message,details='unknown','',[]
+        raise SystemExit(f'YouTube {endpoint} HTTP {e.code}: {reason}; {message[:300]}; {details}') from None
 def seconds(s):
     m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',s)
     return sum(int(x or 0)*n for x,n in zip(m.groups(),(3600,60,1))) if m else 0
