@@ -13,15 +13,15 @@ def seconds(s):
 def main():
     if not KEY: raise SystemExit('Secret YOUTUBE_API_KEY absent')
     old=json.loads(OUT.read_text()) if OUT.exists() else []
-    videos={v['id']:v for v in old if 0<v.get('duration',0)<60}
+    videos={v['id']:v for v in old if 0<v.get('duration',0)<=600}
     themes={'Science':'science découverte positive','Nature':'protection nature animaux sauvetage','Solidarité':'solidarité initiative positive','Innovation':'innovation écologique solution'}
     theme=list(themes)[datetime.now(timezone.utc).hour%len(themes)]
-    hits=api('search',part='snippet',q=themes[theme]+' shorts',type='video',videoEmbeddable='true',videoDuration='short',safeSearch='strict',relevanceLanguage='fr',maxResults=50,order='date',publishedAfter=(datetime.now(timezone.utc)-timedelta(days=14)).isoformat().replace('+00:00','Z'))
+    hits=api('search',part='snippet',q=themes[theme],type='video',videoEmbeddable='true',safeSearch='strict',relevanceLanguage='fr',maxResults=50,order='date',publishedAfter=(datetime.now(timezone.utc)-timedelta(days=14)).isoformat().replace('+00:00','Z'))
     ids=[x['id']['videoId'] for x in hits]
     if ids:
         for x in api('videos',part='snippet,contentDetails,status',id=','.join(ids)):
             d=seconds(x['contentDetails']['duration'])
-            if not 0<d<60 or not x['status'].get('embeddable') or x['status'].get('privacyStatus')!='public': continue
+            if not 0<d<=600 or not x['status'].get('embeddable') or x['status'].get('privacyStatus')!='public': continue
             i=x['id']; s=x['snippet']
             videos[i]={'id':i,'title':s['title'],'theme':theme,'source':'YouTube','channel':s['channelTitle'],'published':s['publishedAt'],'url':'https://www.youtube.com/watch?v='+i,'duration':d,'status':videos.get(i,{}).get('status','pending_review')}
     OUT.write_text(json.dumps(sorted(videos.values(),key=lambda x:x['published'],reverse=True)[:500],ensure_ascii=False,indent=2)+'\n')
