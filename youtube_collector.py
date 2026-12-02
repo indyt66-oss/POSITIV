@@ -4,14 +4,14 @@ from pathlib import Path
 KEY=os.environ.get('YOUTUBE_API_KEY','')
 OUT=Path('data/videos.json')
 def api(endpoint,**params):
-    params['key']=KEY
+    params['key']=KEY.strip()
     try:
         with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(params),timeout=30) as r:
             return json.load(r)['items']
     except urllib.error.HTTPError as e:
         try: reason=json.load(e).get('error',{}).get('errors',[{}])[0].get('reason','unknown')
         except Exception: reason='unknown'
-        raise SystemExit(f'YouTube HTTP {e.code}: {reason}') from None
+        raise SystemExit(f'YouTube {endpoint} HTTP {e.code}: {reason}') from None
 def seconds(s):
     m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',s)
     return sum(int(x or 0)*n for x,n in zip(m.groups(),(3600,60,1))) if m else 0
@@ -21,7 +21,7 @@ def main():
     videos={v['id']:v for v in old if 0<v.get('duration',0)<=600}
     themes={'Science':'science découverte positive','Nature':'protection nature animaux sauvetage','Solidarité':'solidarité initiative positive','Innovation':'innovation écologique solution'}
     theme=list(themes)[datetime.now(timezone.utc).hour%len(themes)]
-    hits=api('search',part='snippet',q=themes[theme],type='video',videoEmbeddable='true',safeSearch='strict',relevanceLanguage='fr',maxResults=50,order='date',publishedAfter=(datetime.now(timezone.utc)-timedelta(days=14)).isoformat().replace('+00:00','Z'))
+    hits=api('search',part='snippet',q=themes[theme],type='video',maxResults=25)
     ids=[x['id']['videoId'] for x in hits]
     if ids:
         for x in api('videos',part='snippet,contentDetails,status',id=','.join(ids)):
