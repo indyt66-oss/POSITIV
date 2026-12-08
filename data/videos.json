@@ -1,5 +1,27 @@
 [
   {
+    "id": "JrGadVVUqHE",
+    "title": "Ils écrivent l’espoir : une chanson créée avec les patients et leurs proches",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Tous Optimistes",
+    "published": "2026-12-05T19:20:06Z",
+    "url": "https://www.youtube.com/watch?v=JrGadVVUqHE",
+    "duration": 28,
+    "status": "pending_review"
+  },
+  {
+    "id": "CaXxzPQCkuk",
+    "title": "Le style pour tous : les personnes handicapées au cœur du design",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Tous Optimistes",
+    "published": "2026-12-05T17:00:39Z",
+    "url": "https://www.youtube.com/watch?v=CaXxzPQCkuk",
+    "duration": 43,
+    "status": "pending_review"
+  },
+  {
     "id": "aWCvsub5H4g",
     "title": "À Montréal, ces manteaux réchauffent les cœurs",
     "theme": "Solidarité",
@@ -66,6 +88,17 @@
     "published": "2026-12-01T07:49:47Z",
     "url": "https://www.youtube.com/watch?v=PXLapezYETM",
     "duration": 108,
+    "status": "pending_review"
+  },
+  {
+    "id": "IOTKIigMDNU",
+    "title": "Women’s Health Initiative: What the HRT Debate Misses",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Man Of Legacy",
+    "published": "2026-11-30T23:00:07Z",
+    "url": "https://www.youtube.com/watch?v=IOTKIigMDNU",
+    "duration": 31,
     "status": "pending_review"
   },
   {
@@ -146,6 +179,17 @@
     "published": "2026-11-24T10:32:39Z",
     "url": "https://www.youtube.com/watch?v=sgLNzSbt6KE",
     "duration": 100,
+    "status": "pending_review"
+  },
+  {
+    "id": "xIARvlIHmbs",
+    "title": "Son fils en fauteuil : le défi qui a lancé leur projet #shorts",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Cocori'Rock",
+    "published": "2026-11-24T09:47:57Z",
+    "url": "https://www.youtube.com/watch?v=xIARvlIHmbs",
+    "duration": 38,
     "status": "pending_review"
   },
   {
@@ -504,6 +548,17 @@
     "status": "pending_review"
   },
   {
+    "id": "bPY8t9It9eo",
+    "title": "Félicitations à Jhonson Napoléon pour cette initiative porteuse d’espoir pour Haïti !",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "ANN SOVE AYITI LIVE",
+    "published": "2026-10-13T13:53:21Z",
+    "url": "https://www.youtube.com/watch?v=bPY8t9It9eo",
+    "duration": 145,
+    "status": "pending_review"
+  },
+  {
     "id": "b9OuQmwjQI8",
     "title": "Dark Energy May Not Be What We Thought! 🌌",
     "theme": "Science",
@@ -534,6 +589,17 @@
     "published": "2026-10-08T22:18:35Z",
     "url": "https://www.youtube.com/watch?v=-miXEX3pz10",
     "duration": 75,
+    "status": "pending_review"
+  },
+  {
+    "id": "oBVAilo0Pi8",
+    "title": "BIIIIP - VEJA",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Le BIIIIP",
+    "published": "2026-10-08T16:00:34Z",
+    "url": "https://www.youtube.com/watch?v=oBVAilo0Pi8",
+    "duration": 127,
     "status": "pending_review"
   },
   {
@@ -757,6 +823,17 @@
     "status": "pending_review"
   },
   {
+    "id": "B1Sn3pBK0es",
+    "title": "Demandez Angela Initiative citoyenne de la commune de Carcans. Médocaine TV #gironde #interview",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "la Médocaine TV - 100% positive 100% territoire",
+    "published": "2026-08-04T11:08:09Z",
+    "url": "https://www.youtube.com/watch?v=B1Sn3pBK0es",
+    "duration": 86,
+    "status": "pending_review"
+  },
+  {
     "id": "v2ZhRteTVRo",
     "title": "🍲 Les Marmites du Cœur: 3,000 Meals to Restore Hope for 750 Families in Douala ❤️",
     "theme": "Solidarité",
@@ -779,6 +856,28 @@
     "status": "pending_review"
   },
   {
+    "id": "ebfx8bBp__E",
+    "title": "Great initiative 🙏🏽",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Wazzala Lifestyle",
+    "published": "2026-06-28T03:38:44Z",
+    "url": "https://www.youtube.com/watch?v=ebfx8bBp__E",
+    "duration": 22,
+    "status": "pending_review"
+  },
+  {
+    "id": "B_yHdFzh_Y0",
+    "title": "Un témoignage humain sur le partage, l’accompagnement et l’impact social  #empowerme #believeininjaz",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "INJAZ Al-Maghrib",
+    "published": "2026-06-20T16:00:20Z",
+    "url": "https://www.youtube.com/watch?v=B_yHdFzh_Y0",
+    "duration": 38,
+    "status": "pending_review"
+  },
+  {
     "id": "BwgM4N2l2Co",
     "title": "🦔 🙏 Un sauvetage in extremis pour ce hérisson #viesauvage #animaux #nature",
     "theme": "Nature",
@@ -787,6 +886,17 @@
     "published": "2026-06-14T13:46:21Z",
     "url": "https://www.youtube.com/watch?v=BwgM4N2l2Co",
     "duration": 16,
+    "status": "pending_review"
+  },
+  {
+    "id": "J7E93HoisAI",
+    "title": "D'accord avec Eva ? ✋🏻Signez la pétition !",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Une Bonne Droite",
+    "published": "2026-06-09T15:00:23Z",
+    "url": "https://www.youtube.com/watch?v=J7E93HoisAI",
+    "duration": 4,
     "status": "pending_review"
   },
   {
@@ -842,6 +952,17 @@
     "published": "2026-05-12T15:19:05Z",
     "url": "https://www.youtube.com/watch?v=3o-tGskht1E",
     "duration": 141,
+    "status": "pending_review"
+  },
+  {
+    "id": "6g4OjMYIRDc",
+    "title": "Stop Killing Games : premier vrai pas en Europe  #gaming #gamingnews #actugaming",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Dirmina",
+    "published": "2026-04-23T17:40:41Z",
+    "url": "https://www.youtube.com/watch?v=6g4OjMYIRDc",
+    "duration": 37,
     "status": "pending_review"
   },
   {
@@ -1360,6 +1481,17 @@
     "status": "pending_review"
   },
   {
+    "id": "kJZk6wQqVFc",
+    "title": "FAIRE NATION - PROPOSITION - Initiative Instant T : Mobilisation de la jeunesse",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Diapason",
+    "published": "2025-05-28T17:09:02Z",
+    "url": "https://www.youtube.com/watch?v=kJZk6wQqVFc",
+    "duration": 47,
+    "status": "pending_review"
+  },
+  {
     "id": "jaTkZtgp3yE",
     "title": "Le citron, plus fort que la chimiothérapie contre le cancer ? Info ou intox ?",
     "theme": "Science",
@@ -1492,6 +1624,17 @@
     "status": "pending_review"
   },
   {
+    "id": "hM0dGIVsg1Y",
+    "title": "📽 Nouvelle vidéo à la Donnerie de Houyet 🎥",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Lesse go ! - Podcast Santé",
+    "published": "2025-02-08T22:24:35Z",
+    "url": "https://www.youtube.com/watch?v=hM0dGIVsg1Y",
+    "duration": 156,
+    "status": "pending_review"
+  },
+  {
     "id": "6aG0D3u1AAE",
     "title": "La quantique mode d'emploi (vidéo n°426)",
     "theme": "Science",
@@ -1503,6 +1646,17 @@
     "status": "pending_review"
   },
   {
+    "id": "OIJO5vv5PPE",
+    "title": "Graffiti : des maisons de retraite plus colorées",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "La Tribune de l'Initiative",
+    "published": "2025-01-28T22:27:55Z",
+    "url": "https://www.youtube.com/watch?v=OIJO5vv5PPE",
+    "duration": 50,
+    "status": "pending_review"
+  },
+  {
     "id": "mamWqfd5FSM",
     "title": "La fameuse expérience des piles et de la pièce ! #science #experience #education #scientifique",
     "theme": "Science",
@@ -1511,6 +1665,17 @@
     "published": "2024-12-05T18:16:00Z",
     "url": "https://www.youtube.com/watch?v=mamWqfd5FSM",
     "duration": 60,
+    "status": "pending_review"
+  },
+  {
+    "id": "dVpY95a_YvI",
+    "title": "Ensemble, rendons notre ville propre 🌍 | Action civique à Offset",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "TOGO PERFECT TV - CHAINE OFFICIEL",
+    "published": "2024-12-05T00:00:20Z",
+    "url": "https://www.youtube.com/watch?v=dVpY95a_YvI",
+    "duration": 61,
     "status": "pending_review"
   },
   {
@@ -1690,6 +1855,17 @@
     "status": "pending_review"
   },
   {
+    "id": "r-_MfRSLSgE",
+    "title": "Ateliers parentalité : Un soutien aux familles !",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Armel LAMINSI",
+    "published": "2024-07-03T11:19:54Z",
+    "url": "https://www.youtube.com/watch?v=r-_MfRSLSgE",
+    "duration": 59,
+    "status": "pending_review"
+  },
+  {
     "id": "IfqzSAHSUDE",
     "title": "Innovation écologique au Festival Mythos : Interview du responsable technique WC Loc",
     "theme": "Innovation",
@@ -1712,6 +1888,17 @@
     "status": "pending_review"
   },
   {
+    "id": "wz4zEk-__m8",
+    "title": "Vie démocratique/Initiatives Citoyennes Européennes - Yann Wehrling, Écologie Positive & Territoires",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Écologie Positive & Territoires",
+    "published": "2024-04-25T10:01:00Z",
+    "url": "https://www.youtube.com/watch?v=wz4zEk-__m8",
+    "duration": 48,
+    "status": "pending_review"
+  },
+  {
     "id": "VdSNTR3NgrQ",
     "title": "SUAIRE DE TURIN : La photographie qui a fait découvrir une image en négatif... #shorts",
     "theme": "Science",
@@ -1731,6 +1918,17 @@
     "published": "2024-03-29T15:30:07Z",
     "url": "https://www.youtube.com/watch?v=TbQ10U7TRnM",
     "duration": 60,
+    "status": "pending_review"
+  },
+  {
+    "id": "yJF01GJtfwc",
+    "title": "Superhéros pour les petits guerriers hospitalisés, la mission d'une vie.",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Les Talents de la Terre",
+    "published": "2024-03-28T13:47:23Z",
+    "url": "https://www.youtube.com/watch?v=yJF01GJtfwc",
+    "duration": 58,
     "status": "pending_review"
   },
   {
@@ -2138,6 +2336,17 @@
     "published": "2022-02-10T08:22:32Z",
     "url": "https://www.youtube.com/watch?v=oXALIOUzeRU",
     "duration": 490,
+    "status": "pending_review"
+  },
+  {
+    "id": "5oZWL2I81z8",
+    "title": "LH20 2021 - Interview de Léa Lassarat : Initiative valorisant l’économie positive sur le territoire",
+    "theme": "Solidarité",
+    "source": "YouTube",
+    "channel": "Institut de l'Economie Positive",
+    "published": "2021-09-24T12:58:56Z",
+    "url": "https://www.youtube.com/watch?v=5oZWL2I81z8",
+    "duration": 56,
     "status": "pending_review"
   },
   {
