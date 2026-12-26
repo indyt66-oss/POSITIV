@@ -11,6 +11,39 @@
     "status": "pending_review"
   },
   {
+    "id": "uBqrI0ZEkGU",
+    "title": "Let's Put This Idea to the Test! 🔬✨ #Discovery",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "SmartJo! ",
+    "published": "2026-12-24T12:10:16Z",
+    "url": "https://www.youtube.com/watch?v=uBqrI0ZEkGU",
+    "duration": 16,
+    "status": "pending_review"
+  },
+  {
+    "id": "kqkZxAShewY",
+    "title": "🌍 Join the DNAXplore Global Movement! Share Science, Inspire Millions & Spread Knowledge Worldwide!🧬",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Rodrigo Nunes Cal",
+    "published": "2026-12-24T09:26:38Z",
+    "url": "https://www.youtube.com/watch?v=kqkZxAShewY",
+    "duration": 11,
+    "status": "pending_review"
+  },
+  {
+    "id": "G5WEzTcFuqo",
+    "title": "Who Discovered the Electron? JJ Thomson's Cathode Ray Experiment | History of the Atom Part 5",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Whycrest Academy",
+    "published": "2026-12-23T10:00:05Z",
+    "url": "https://www.youtube.com/watch?v=G5WEzTcFuqo",
+    "duration": 78,
+    "status": "pending_review"
+  },
+  {
     "id": "1uZT3zwRTrs",
     "title": "Nuit de l’écologie 2026 : Faire de l’engagement environnemental un moteur de transformation durable",
     "theme": "Innovation",
@@ -19,6 +52,17 @@
     "published": "2026-12-22T15:42:20Z",
     "url": "https://www.youtube.com/watch?v=1uZT3zwRTrs",
     "duration": 121,
+    "status": "pending_review"
+  },
+  {
+    "id": "vYy7xAan5Wg",
+    "title": "How Was the First X-Ray Discovered?",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Secret Life of Everything",
+    "published": "2026-12-22T13:02:50Z",
+    "url": "https://www.youtube.com/watch?v=vYy7xAan5Wg",
+    "duration": 37,
     "status": "pending_review"
   },
   {
@@ -41,6 +85,17 @@
     "published": "2026-12-21T20:05:06Z",
     "url": "https://www.youtube.com/watch?v=1_Ww6mZBqE8",
     "duration": 56,
+    "status": "pending_review"
+  },
+  {
+    "id": "7LqdOUeOdGM",
+    "title": "Turning PVC Plastic Waste into Lubricating Oil! | Science Breakthrough Explained",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Life Positive",
+    "published": "2026-12-21T13:32:56Z",
+    "url": "https://www.youtube.com/watch?v=7LqdOUeOdGM",
+    "duration": 40,
     "status": "pending_review"
   },
   {
@@ -187,6 +242,17 @@
     "status": "pending_review"
   },
   {
+    "id": "VIOajY0BD88",
+    "title": "The discovery that changed the atom forever. ⚛️#ElectronDiscovery#JJThomson#AtomicPhysics#Scientific",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "MineYourBrain",
+    "published": "2026-12-18T05:10:07Z",
+    "url": "https://www.youtube.com/watch?v=VIOajY0BD88",
+    "duration": 58,
+    "status": "pending_review"
+  },
+  {
     "id": "tZY5CKdVh84",
     "title": "Amazing Bird Rescue Before Nightfall! Can I Save Him in Time? 😰🐦",
     "theme": "Nature",
@@ -261,6 +327,17 @@
     "published": "2026-12-17T04:56:48Z",
     "url": "https://www.youtube.com/watch?v=f5ek1ep1Lxs",
     "duration": 11,
+    "status": "pending_review"
+  },
+  {
+    "id": "Lbavwj2Gc20",
+    "title": "Helicobacter pylori : From Gastritis to Stomach Ulcers & Cancer Risk | Know the Facts!",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Dr. Spoorthy Kolluri | Medical Oncologist",
+    "published": "2026-12-17T04:39:06Z",
+    "url": "https://www.youtube.com/watch?v=Lbavwj2Gc20",
+    "duration": 168,
     "status": "pending_review"
   },
   {
@@ -1579,6 +1656,17 @@
     "published": "2026-10-10T10:34:58Z",
     "url": "https://www.youtube.com/watch?v=wsVlcnjO1WU",
     "duration": 69,
+    "status": "pending_review"
+  },
+  {
+    "id": "vNiYs9Ko13M",
+    "title": "Scientists Can Control Brain Cells With LIGHT! 🧠",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Biologia",
+    "published": "2026-10-10T02:00:18Z",
+    "url": "https://www.youtube.com/watch?v=vNiYs9Ko13M",
+    "duration": 31,
     "status": "pending_review"
   },
   {
@@ -3087,6 +3175,17 @@
     "status": "pending_review"
   },
   {
+    "id": "FdgdIoSk2pY",
+    "title": "Une expérience super cool ! #science #apprendre #scientifique",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Gauthier Dm - Science",
+    "published": "2025-02-02T10:37:00Z",
+    "url": "https://www.youtube.com/watch?v=FdgdIoSk2pY",
+    "duration": 15,
+    "status": "pending_review"
+  },
+  {
     "id": "OIJO5vv5PPE",
     "title": "Graffiti : des maisons de retraite plus colorées",
     "theme": "Solidarité",
@@ -3615,6 +3714,17 @@
     "status": "pending_review"
   },
   {
+    "id": "tZ-S5Rl-CVw",
+    "title": "Eau chaude VS Eau Froide ! #science #apprendre #education #scienceexperiment #experience #eau",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Gauthier Dm - Science",
+    "published": "2024-02-21T12:11:00Z",
+    "url": "https://www.youtube.com/watch?v=tZ-S5Rl-CVw",
+    "duration": 51,
+    "status": "pending_review"
+  },
+  {
     "id": "RL_45L77KFU",
     "title": "Istanbul est vraiment une ville incroyable pour les animaux !",
     "theme": "Nature",
@@ -3986,6 +4096,17 @@
     "published": "2022-12-06T13:09:02Z",
     "url": "https://www.youtube.com/watch?v=BSUjRwbvrX0",
     "duration": 15,
+    "status": "pending_review"
+  },
+  {
+    "id": "1fNVAd3oRqY",
+    "title": "A Positive change for this Reef Ecosystem",
+    "theme": "Science",
+    "source": "YouTube",
+    "channel": "Bendi Behind the Lens",
+    "published": "2022-11-25T12:00:02Z",
+    "url": "https://www.youtube.com/watch?v=1fNVAd3oRqY",
+    "duration": 16,
     "status": "pending_review"
   },
   {
